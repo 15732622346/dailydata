@@ -749,10 +749,18 @@
           "source_record_id": null,
           "method": "用户补记2026-11-07共12条",
           "remaining_after": 43
+        },
+        {
+          "date": "2026-11-30",
+          "amount": 4,
+          "unit": "条",
+          "source_record_id": "rec_20261130_068~071",
+          "method": "2026-11-30 实际记录 71 条，超出每日 55 条目标 16 条；按一对一回补最早未清记录条数欠账（不跨领域折算），本条回补 4 条（来源 rec_20261130_068~071）。",
+          "remaining_after": 39
         }
       ],
       "remaining": {
-        "amount": 43,
+        "amount": 39,
         "unit": "条"
       },
       "status": "观察中",
@@ -892,12 +900,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-11-30",
+          "amount": 10,
+          "unit": "条",
+          "source_record_id": "rec_20261130_056~065",
+          "method": "2026-11-30 实际记录 71 条，超出每日 55 条目标 16 条；按一对一回补最早未清记录条数欠账（不跨领域折算），本条回补 10 条（来源 rec_20261130_056~065）。",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 10,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回归",
       "note": "当日45条，缺10条。此前未入账，2026-11-17补入。"
     },
     {
@@ -916,12 +933,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-11-30",
+          "amount": 2,
+          "unit": "条",
+          "source_record_id": "rec_20261130_066~067",
+          "method": "2026-11-30 实际记录 71 条，超出每日 55 条目标 16 条；按一对一回补最早未清记录条数欠账（不跨领域折算），本条回补 2 条（来源 rec_20261130_066~067）。",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 2,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回归",
       "note": "当日53条，缺2条。此前未入账，2026-11-17补入。"
     },
     {
