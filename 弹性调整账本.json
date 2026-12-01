@@ -254,10 +254,18 @@
           "source_record_id": "rec_20261112_043",
           "method": "用户明确说今天热量还账300大卡。未指定账目，按发生日期由早到晚结到本条。只认这300千卡，不把当天饮食再额外折算",
           "remaining_after": 2650
+        },
+        {
+          "date": "2026-12-01",
+          "amount": 500,
+          "unit": "千卡",
+          "source_record_id": null,
+          "method": "用户 2026-12-01 明确说明「饮食还了500大卡」；按账面回调、同领域同单位由早到晚结清本条。",
+          "remaining_after": 2150
         }
       ],
       "remaining": {
-        "amount": 2650,
+        "amount": 2150,
         "unit": "kcal（账面估算余额：2950−300；不是测量所得的生理能量缺口）"
       },
       "status": "观察中",
@@ -800,13 +808,21 @@
           "source_record_id": "rec_20261201_056~rec_20261201_062",
           "method": "2026-12-01 实际记录 62 条，超出每日 55 条额度 7 条；按一对一回补最早未清记录条数欠账（不跨领域折算），本条回补 7 条。",
           "remaining_after": 32
+        },
+        {
+          "date": "2026-12-01",
+          "amount": 32,
+          "unit": "条",
+          "source_record_id": null,
+          "method": "用户 2026-12-01 明确说明「记录条数还了100条」；按同领域同单位由早到晚一对一回补。",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 32,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回归",
       "note": "无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -849,13 +865,21 @@
           "source_record_id": null,
           "method": "用户补记2026-11-08做饭（已确认没看视频）",
           "remaining_after": 51
+        },
+        {
+          "date": "2026-12-01",
+          "amount": 51,
+          "unit": "条",
+          "source_record_id": null,
+          "method": "用户 2026-12-01 明确说明「记录条数还了100条」；按同领域同单位由早到晚一对一回补。",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 51,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回归",
       "note": "无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -1028,12 +1052,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-01",
+          "amount": 6,
+          "unit": "条",
+          "source_record_id": null,
+          "method": "用户 2026-12-01 明确说明「记录条数还了100条」；按同领域同单位由早到晚一对一回补。",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 6,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回归",
       "note": "当日49条，缺6条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1052,9 +1085,18 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-01",
+          "amount": 11,
+          "unit": "条",
+          "source_record_id": null,
+          "method": "用户 2026-12-01 明确说明「记录条数还了100条」；按同领域同单位由早到晚一对一回补。",
+          "remaining_after": 7
+        }
+      ],
       "remaining": {
-        "amount": 18,
+        "amount": 7,
         "unit": "条"
       },
       "status": "观察中",
