@@ -1126,13 +1126,21 @@
           "source_record_id": null,
           "method": "用户 2026-12-01 明确说明「记录条数还了100条」；按同领域同单位由早到晚一对一回补。",
           "remaining_after": 7
+        },
+        {
+          "date": "2026-12-17",
+          "amount": 7,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261217_018",
+          "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 7,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日37条，缺18条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1151,12 +1159,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-17",
+          "amount": 4,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261217_018",
+          "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 4,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日51条，缺4条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1175,12 +1192,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-17",
+          "amount": 9,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261217_018",
+          "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 9,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日46条，缺9条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1199,12 +1225,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-17",
+          "amount": 40,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261217_018",
+          "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 40,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日15条，缺40条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1223,9 +1258,18 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-17",
+          "amount": 40,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261217_018",
+          "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
+          "remaining_after": 4
+        }
+      ],
       "remaining": {
-        "amount": 44,
+        "amount": 4,
         "unit": "条"
       },
       "status": "观察中",
