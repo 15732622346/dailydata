@@ -792,13 +792,21 @@
           "source_record_id": "rec_20261217_017",
           "method": "今日 1000 千卡回调中，先结清 10-18 剩余 150 千卡，余 850 千卡按顺序结到本条",
           "remaining_after": 850
+        },
+        {
+          "date": "2026-12-18",
+          "amount": 850,
+          "unit": "千卡（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_009",
+          "method": "用户确认还 1000 大卡；按先结最早的账顺序结到本条",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 850,
+        "amount": 0,
         "unit": "千卡"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "社交餐属于规则允许的弹性范围，不视为减脂失败、不开罚单、不扣自律分。只记超平常部分，不记整餐。饮食分在评分里已按高油高糖和热量超标扣分，账本不重复处罚。"
     },
     {
@@ -995,9 +1003,18 @@
         "method": "之后按平常、可持续的饮食逐步回归，可在账本追加正常回归记录减少remaining；不要求精确还清，不绝食、不跳餐、不用惩罚性运动补偿",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 150,
+          "unit": "千卡（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_009",
+          "method": "用户确认还 1000 大卡；按先结最早的账顺序结到本条",
+          "remaining_after": 1050
+        }
+      ],
       "remaining": {
-        "amount": 1200,
+        "amount": 1050,
         "unit": "千卡"
       },
       "status": "观察中",
