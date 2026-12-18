@@ -1283,13 +1283,21 @@
           "source_record_id": "rec_20261217_018",
           "method": "用户以近期记录进步、已形成自己的记录风格为由，确认本次回调 100 条；按先结最早的账顺序结到本条",
           "remaining_after": 4
+        },
+        {
+          "date": "2026-12-18",
+          "amount": 4,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "用户以近期记录量充足为由确认回调 200 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 4,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日11条，缺44条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1308,12 +1316,21 @@
         "method": "之后某天实际超过55条的部分按条一对一回补，不跨领域折算，不要求双倍补记",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 14,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "用户以近期记录量充足为由确认回调 200 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 14,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "当日41条，缺14条。此前未入账，2026-11-17补入。"
     },
     {
@@ -1332,12 +1349,21 @@
         "method": "恢复每日正常记录节奏，后续以持续达标逐步消化",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 39,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "用户以近期记录量充足为由确认回调 200 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 39,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "2026-11-24补记：昨晚因断网未能在当天结束时触发入账，按当日实际16条补算差额。无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -1356,12 +1382,21 @@
         "method": "恢复每日正常记录节奏，后续以持续达标逐步消化",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 66,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "用户以近期记录量充足为由确认回调 200 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 66,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "2026-11-25按规则2.1.2（v1.83）结算：缺44条×1.5=66，恰为整数，向上取整仍为66。无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -1380,12 +1415,21 @@
         "method": "恢复每日正常记录节奏，后续以持续达标逐步消化；之后某天实际超过55条的部分仍按一对一回补",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 41,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "用户以近期记录量充足为由确认回调 200 条；按先结最早的账顺序结到本条",
+          "remaining_after": 0
+        }
+      ],
       "remaining": {
-        "amount": 41,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "2026-11-30按规则2.1.2补结算：缺27条×1.5=40.5，向上取整为41条。当日结算应由2026-11-28第二条记录触发，但11-28当天无任何记录、未触发，故补入。无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -1404,9 +1448,18 @@
         "method": "恢复每日正常记录节奏，后续以持续达标逐步消化；之后某天实际超过55条的部分仍按一对一回补",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-18",
+          "amount": 36,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261218_010",
+          "method": "200 条回调中，前四笔与 11-27 结清后余 36 条，按顺序结到本条",
+          "remaining_after": 45
+        }
+      ],
       "remaining": {
-        "amount": 81,
+        "amount": 45,
         "unit": "条"
       },
       "status": "观察中",
