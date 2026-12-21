@@ -1011,10 +1011,18 @@
           "source_record_id": "rec_20261218_009",
           "method": "用户确认还 1000 大卡；按先结最早的账顺序结到本条",
           "remaining_after": 1050
+        },
+        {
+          "date": "2026-12-21",
+          "amount": 1000,
+          "unit": "千卡（用户确认的账面回调量）",
+          "source_record_id": "rec_20261221_010",
+          "method": "用户确认还 1000 大卡；按先结最早的账顺序结到本条",
+          "remaining_after": 50
         }
       ],
       "remaining": {
-        "amount": 1050,
+        "amount": 50,
         "unit": "千卡"
       },
       "status": "观察中",
@@ -1456,13 +1464,21 @@
           "source_record_id": "rec_20261218_010",
           "method": "200 条回调中，前四笔与 11-27 结清后余 36 条，按顺序结到本条",
           "remaining_after": 45
+        },
+        {
+          "date": "2026-12-21",
+          "amount": 45,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261221_009",
+          "method": "100 条回调先结清本条（原剩 45 条）",
+          "remaining_after": 0
         }
       ],
       "remaining": {
-        "amount": 45,
+        "amount": 0,
         "unit": "条"
       },
-      "status": "观察中",
+      "status": "已回调",
       "note": "2026-11-30按规则2.1.2结算：当日0条，55×1.5=82.5，向上取整83条。同日补记该日订单1条（rec_20261128_001，下单时间11-28 15:42）后实际为1条，差额改为54条×1.5=81条，向上取整81。无期限挂账；不用其他领域抵扣。"
     },
     {
@@ -1481,9 +1497,18 @@
         "method": "恢复每日正常记录节奏，后续以持续达标逐步消化；之后某天实际超过55条的部分仍按一对一回补",
         "deadline": null
       },
-      "adjustments": [],
+      "adjustments": [
+        {
+          "date": "2026-12-21",
+          "amount": 55,
+          "unit": "条（用户确认的账面回调量）",
+          "source_record_id": "rec_20261221_009",
+          "method": "100 条回调结清 11-28 后余 55 条，按顺序结到本条",
+          "remaining_after": 22
+        }
+      ],
       "remaining": {
-        "amount": 77,
+        "amount": 22,
         "unit": "条"
       },
       "status": "观察中",
