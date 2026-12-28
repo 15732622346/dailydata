@@ -36742,6 +36742,40 @@
       "details": "用户口述原话：「我继续赶路」。交通方式与具体位置未说明。",
       "source": "用户口述",
       "note": "承接 rec_20261228_007 前往公司路上，仍在途中。"
+    },
+    {
+      "id": "rec_20261228_009",
+      "timestamp": "2026-12-28T09:48",
+      "type": "收支",
+      "event": "打车去车站",
+      "details": {
+        "direction": "支出",
+        "amount": 30.0,
+        "currency": "CNY",
+        "category": "交通",
+        "description": "打车去车站",
+        "account": "",
+        "merchant": ""
+      },
+      "source": "用户明确",
+      "note": "当日出行费用，与 rec_20261228_005～008 为同一趟行程；是否已支付成功未说明。"
+    },
+    {
+      "id": "rec_20261228_010",
+      "timestamp": "2026-12-28T09:48",
+      "type": "收支",
+      "event": "高铁票",
+      "details": {
+        "direction": "支出",
+        "amount": 54.0,
+        "currency": "CNY",
+        "category": "交通",
+        "description": "高铁票",
+        "account": "",
+        "merchant": ""
+      },
+      "source": "用户明确",
+      "note": "当日出行费用，与 rec_20261228_005～008 为同一趟行程；是否已支付成功未说明。"
     }
   ],
   "profile_score": {
